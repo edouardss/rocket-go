@@ -1,0 +1,13 @@
+{
+  "module_name": "rocket-go",
+  "namespace": "edss",
+  "language": "go",
+  "resource_type": "component",
+  "resource_subtype": "sensor",
+  "model_name": "mpu-sensor",
+  "enable_cloud_build": true,
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2025-09-26T02:41:45.264039Z",
+  "module_readme_link": "README.md"
+}

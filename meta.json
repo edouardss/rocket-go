@@ -1,0 +1,42 @@
+{
+  "$schema": "https://dl.viam.dev/module.schema.json",
+  "module_id": "edss:rocket-go",
+  "visibility": "private",
+  "url": "",
+  "description": "Rocket sensor components: HX711 loadcell, BMP altitude, and IMU motion sensors",
+  "models": [
+    {
+      "api": "rdk:component:sensor",
+      "model": "edss:rocket-go:hx711-loadcell",
+      "short_description": "HX711 ADC with load cell for weight measurement",
+      "markdown_link": "README.md#model-edssrocket-gohx711-loadcell"
+    },
+    {
+      "api": "rdk:component:sensor",
+      "model": "edss:rocket-go:bmp-altitude",
+      "short_description": "BMP sensor for atmospheric pressure and altitude measurement",
+      "markdown_link": "README.md#model-edssrocket-gobmp-altitude"
+    },
+    {
+      "api": "rdk:component:sensor",
+      "model": "edss:rocket-go:imu-sensor",
+      "short_description": "IMU sensor for motion sensing (MPU6050/MPU9250)",
+      "markdown_link": "README.md#model-edssrocket-goimu-sensor"
+    }
+  ],
+  "applications": null,
+  "markdown_link": "README.md",
+  "entrypoint": "bin/rocket-go",
+  "first_run": "",
+  "build": {
+    "build": "make module.tar.gz",
+    "setup": "make setup",
+    "path": "module.tar.gz",
+    "arch": [
+      "linux/amd64",
+      "linux/arm64",
+      "darwin/arm64",
+      "windows/amd64"
+    ]
+  }
+}
